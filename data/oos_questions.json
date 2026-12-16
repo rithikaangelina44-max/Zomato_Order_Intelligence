@@ -1,0 +1,10 @@
+[
+  {"type": "near-domain", "question": "Do you deliver food to London?"},
+  {"type": "near-domain", "question": "Can I schedule a meal delivery for next month?"},
+  {"type": "near-domain", "question": "Can a rider carry a birthday cake with candles?"},
+  {"type": "near-domain", "question": "Can I change my order after the restaurant starts cooking?"},
+  {"type": "far-domain", "question": "What is the capital city of France?"},
+  {"type": "far-domain", "question": "How do I solve a quadratic equation?"},
+  {"type": "far-domain", "question": "Who won the 1998 FIFA World Cup?"},
+  {"type": "far-domain", "question": "What is the best way to grow tomatoes indoors?"}
+]

@@ -1,0 +1,62 @@
+# Python bytecode and test/type-check caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local environment configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Local credentials, certificates, and secret files
+*credentials*
+*secrets*
+*secret*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary files, editor backups, and local logs
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+~$*
+*.log
+tmp/
+temp/
+logs/predictions.jsonl
+
+# Local retrieval index and package/build output
+chroma_store/
+node_modules/
+dist/
+build/
+
+# Keep submission free of notebooks, PDFs, screenshots, and generated plots
+*.ipynb
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+screenshots/
+plots/
+
+# Operating-system files
+.DS_Store
+Thumbs.db

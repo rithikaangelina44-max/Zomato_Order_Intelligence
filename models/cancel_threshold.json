@@ -1,0 +1,7 @@
+{
+  "threshold": 0.1,
+  "selection": "minimum expected cost from training out-of-fold probabilities",
+  "false_negative_cost_inr": 120,
+  "false_positive_cost_inr": 15,
+  "oof_cost_inr_per_1000": 5675.167224080267
+}

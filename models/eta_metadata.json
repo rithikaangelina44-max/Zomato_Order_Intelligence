@@ -1,0 +1,8 @@
+{
+  "model_name": "Lasso",
+  "validation_rmse": 5.407158160419227,
+  "training_mean_minutes": 53.91660744147157,
+  "test_rmse": 5.578382277793904,
+  "test_mae": 4.147518787329295,
+  "test_r2": 0.8569498391545327
+}
